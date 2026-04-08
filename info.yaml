@@ -1,0 +1,9 @@
+project:
+  title: "Smart Parking FSM Controller"
+  description: "FSM-based smart parking system"
+  language: "Verilog"
+
+  top_module: "tt_um_smart_parking"
+
+  source_files:
+    - tt_um_smart_parking.v
